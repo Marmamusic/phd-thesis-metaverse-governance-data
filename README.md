@@ -13,7 +13,7 @@ Supplementary datasets accompanying **Chapter 2 (Sections 2.4 and 2.5)** and **A
 | --- | --- |
 | `Literature_review_Governance_metaverse.xlsx` | Complete recoded coding workbook (`Sheet1`, 100 contiguous rows spanning `A1:L100`, Columns A–L), live formula summary (`Summary_Counts`), and DOI/citation metadata (`Metadata`). Cleaned, deduplicated, and coded with a controlled `snake_case` taxonomy (0 blanks, 0 duplicates). |
 | `Literature_Review_Coding_Summary_Annex9b.xlsx` | Compact summary workbook prepared for Annex 9b: dataset counts (`Overview`), exact code frequencies with percentages for `n = 88` metaverse papers and `n = 10` Handbook chapters (`Code_Frequencies`), and 5 illustrative sample entries (`Sample_Rows`). |
-| `Literature_review_Simondon_RECODED.xlsx` | Recoded Simondon, individuation, and metaverse literature review workbook (Section 2.5 & Annex 9d; `Sheet1` spanning `A1:I57` with **56 unique publications** reconciled from 61 PDFs across 5 folders: 5 duplicate file copies removed, 1 paywall preview flagged — `Nandwani, 2024`), Q1–Q6 controlled `snake_case` coding + analytical group (`G1–G5`: `22 / 6 / 12 / 11 / 5`), and collision-safe live formula summary (`Summary_Counts`). |
+| `Literature_review_Simondon.xlsx` | Recoded Simondon, individuation, and metaverse literature review workbook (Section 2.5 & Annex 9d; `Sheet1` spanning `A1:I57` with **56 unique publications** reconciled from 61 PDFs across 5 folders: 5 duplicate file copies removed, 1 paywall preview flagged — `Nandwani, 2024`), Q1–Q6 controlled `snake_case` coding + analytical group (`G1–G5`: `22 / 6 / 12 / 11 / 5`), and collision-safe live formula summary (`Summary_Counts`). |
 
 ## Dataset Composition (`Sheet1`)
 
@@ -42,7 +42,7 @@ Supplementary datasets accompanying **Chapter 2 (Sections 2.4 and 2.5)** and **A
 | K | `Solutions` | Multi-label (12 codes) | **Q6** — Proposed regulatory, institutional, technical, or community solutions. |
 | L | `Philosophical aspects` | Single-label (3 codes) | **Q7** — Orientation: `hybrid`, `process_centric`, or `outcome_centric`. |
 
-## Simondon Literature Review Dataset (`Literature_review_Simondon_RECODED.xlsx`)
+## Simondon Literature Review Dataset (`Literature_review_Simondon.xlsx`)
 
 - **Scope (Section 2.5 & Annex 9d):** 61 PDF files across 5 source folders → **56 unique publications** (55 full-text + 1 abstract-only preview, `Nandwani, 2024`; 5 duplicate copies reconciled separately).
 - **Columns (`A1:I57`):** `File name` (`A`), `Full title` (`B`), Q1 depth of engagement with Simondon (`C`), Q2 Simondonian concepts mobilised (`D`, multi-tag), Q3 secondary thinkers (`E`, multi-tag), Q4 epistemic / operationalisation (`F`), Q5 co-individuation via governance (`G`), Q6 normative approach (`H`, multi-tag), and analytical group (`I`: `g1_simondon_media=22`, `g2_vr_phenomenology=6`, `g3_governance_minimal_simondon=12`, `g4_bridging_simondon_vr_or_gov=11`, `g5_incidental=5`).
