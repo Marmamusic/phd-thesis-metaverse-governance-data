@@ -1,12 +1,17 @@
 # Systematic Governance Literature Review — Coded Dataset (PhD Thesis Supplementary Data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755224.svg)](https://doi.org/10.5281/zenodo.25755224)
+
 Supplementary dataset accompanying **Chapter 2, Section 2.4** and **Annex 9b** of the doctoral thesis by **Martin Schmalzried** (University College Dublin).
+
+- **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25755224
+- **Archived Release:** https://github.com/Marmamusic/phd-thesis-metaverse-governance-data/releases/tag/v1.1
 
 ## Files in this Repository
 
 | File | Description |
 | --- | --- |
-| `Literature_review_Governance_metaverse.xlsx` | Complete recoded coding workbook (`Sheet1`, 100 contiguous rows spanning `A1:L100`, Columns A–L). Cleaned, deduplicated, and coded with a controlled `snake_case` taxonomy (0 blanks, 0 duplicates). |
+| `Literature_review_Governance_metaverse.xlsx` | Complete recoded coding workbook (`Sheet1`, 100 contiguous rows spanning `A1:L100`, Columns A–L), live formula summary (`Summary_Counts`), and DOI/citation metadata (`Metadata`). Cleaned, deduplicated, and coded with a controlled `snake_case` taxonomy (0 blanks, 0 duplicates). |
 | `Literature_Review_Coding_Summary_Annex9b.xlsx` | Compact summary workbook prepared for Annex 9b: dataset counts (`Overview`), exact code frequencies with percentages for `n = 88` metaverse papers and `n = 10` Handbook chapters (`Code_Frequencies`), and 5 illustrative sample entries (`Sample_Rows`). |
 
 ## Dataset Composition (`Sheet1`)
@@ -36,11 +41,9 @@ Supplementary dataset accompanying **Chapter 2, Section 2.4** and **Annex 9b** o
 | K | `Solutions` | Multi-label (12 codes) | **Q6** — Proposed regulatory, institutional, technical, or community solutions. |
 | L | `Philosophical aspects` | Single-label (3 codes) | **Q7** — Orientation: `hybrid`, `process_centric`, or `outcome_centric`. |
 
-## Suggested Citation
+## Suggested Citation (APA 7)
 
-> Schmalzried, M. (2026). *Systematic Governance Literature Review — Coded Dataset* (Version v1.1) [Dataset]. GitHub / Zenodo. https://github.com/Marmamusic/phd-thesis-metaverse-governance-data
-
-*(Once archived via Zenodo, replace the GitHub URL with the permanent Zenodo DOI.)*
+> Schmalzried, M. (2026). *Systematic governance literature review — Coded dataset* (Version v1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25755224
 
 ## Licence
 
